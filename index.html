@@ -159,7 +159,7 @@ body { margin: 0; padding: 20px 14px 50px; background: #161618; color: #f0f0f3; 
 .d-poster { width: 40px; height: 60px; border-radius: 6px; object-fit: cover; flex-shrink: 0; margin-top: 1px; background: var(--input); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; }
 .d-poster { cursor: pointer; transition: transform 0.15s ease, filter 0.15s ease; -webkit-user-drag: none; }
 .d-poster:hover { transform: scale(1.03); filter: brightness(1.1); }
-.sh-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 9999999; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; backdrop-filter: blur(6px); user-select: none; padding: 16px; }
+.sh-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 9999999; opacity: 0; pointer-events: none; transition: opacity 0.2s ease, background 0.3s ease; backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); user-select: none; padding: 16px; }
 .sh-lightbox.show { opacity: 1; pointer-events: auto; }
 .sh-lb-stage { position: relative; display: flex; align-items: center; justify-content: center; max-width: 90vw; max-height: 76vh; }
 .sh-lightbox img { max-width: 88vw; max-height: 76vh; object-fit: contain; border-radius: 12px; box-shadow: 0 12px 45px rgba(0,0,0,0.8); transition: transform 0.2s ease; }
