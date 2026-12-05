@@ -204,11 +204,12 @@ body.sh-lb-open .tabs, body.sh-lb-open .sh-mobile-dock { opacity: 0 !important; 
   .cal-grid { grid-auto-rows: 24px !important; gap: 2px !important; }
   .cal-day { height: 24px !important; font-size: 11px; }
   .controls { gap: 6px; }
-      .sh-lightbox { padding: 0 !important; justify-content: center !important; align-items: center !important; }
-  .sh-lb-box { position: relative; width: 100%; height: 100%; justify-content: center !important; align-items: center !important; }
+      .sh-lightbox { padding: 0 !important; }
+  .sh-lb-box { position: relative; width: 100%; height: 100%; }
+  .sh-lb-stage { position: absolute; top: 47%; left: 50%; transform: translate(-50%, -50%); width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px; }
   .sh-lb-poster-div { width: min(72vw, 42vh); height: min(108vw, 63vh); }
-  .sh-lb-top { position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(50% + min(54vw, 31.5vh) + 12px); width: min(72vw, 42vh); height: 34px; margin: 0 !important; }
-  .sh-lb-caption { position: absolute; left: 50%; transform: translateX(-50%); top: calc(50% + min(54vw, 31.5vh) + 16px); width: min(78vw, 46vh); margin: 0 !important; height: auto !important; min-height: 0 !important; gap: 4px; justify-content: flex-start; }
+  .sh-lb-top { position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(53% + min(54vw, 31.5vh) + 12px); width: min(72vw, 42vh); height: 34px; margin: 0 !important; }
+  .sh-lb-caption { position: absolute; left: 50%; transform: translateX(-50%); top: calc(47% + min(54vw, 31.5vh) + 16px); width: min(78vw, 46vh); margin: 0 !important; height: auto !important; min-height: 0 !important; gap: 4px; justify-content: flex-start; }
   .sh-lb-stage { gap: 8px; }
   .sh-lb-nav { width: 32px; height: 32px; font-size: 18px; }
   .sh-lb-close, .sh-lb-share { width: 34px; height: 34px; font-size: 16px; }
