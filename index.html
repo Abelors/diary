@@ -440,8 +440,8 @@ body.sh-lb-open .tabs, body.sh-lb-open .sh-mobile-dock { opacity: 0 !important; 
   .row-acts { right: 0; top: 32px; flex-wrap: wrap; max-width: calc(100% - 12px); }
   .share-btn { width: 32px; height: 32px; }
   .cal-mobile-toggle { display: flex !important; width: 100%; height: 38px; margin: 0 !important; align-items: center; justify-content: space-between; background: #26262b !important; border: 1px solid var(--border) !important; box-shadow: none !important; color: var(--muted) !important; border-radius: 8px; padding: 0 12px !important; font-size: 12.5px; font-weight: 700; cursor: pointer; }
-  .home-add-bar { padding: 7px 8px; }
-  .home-add-bar .card-lbl { display: none; }
+  .home-add-bar { flex-direction: column; align-items: stretch; padding: 9px 10px; gap: 7px; }
+  .home-add-bar .card-lbl { display: block !important; }
   .home-add-cats { width: 100%; display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
   .home-add-cats .add-open-btn { width: 100%; justify-content: center; padding: 0 4px !important; font-size: 11.5px !important; }
 } .edit-modal-backdrop { align-items: center; padding: 64px 12px 40px; }
