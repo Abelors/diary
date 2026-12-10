@@ -44,6 +44,8 @@ body { margin: 0; padding: 20px 14px 50px; background: #161618; color: #f0f0f3; 
 .tabs { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
 .tab-ico { width: 38px; height: 38px; padding: 0; background: var(--card) !important; border: 1px solid var(--border) !important; box-shadow: none !important; color: var(--muted); border-radius: 10px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: border-color .15s ease, background .15s ease; }
 .tab-ico:hover { border-color: rgba(255,255,255,.22); }
+.tab-ico { transition: border-color .15s ease, background .15s ease, transform .1s ease; }
+.tab-ico:active { transform: scale(0.91); }
 .tab-ico img { display: block; width: 18px; height: 18px; pointer-events: none; }
 .tab-ico.active { border-color: var(--accent); background: var(--accent-bg); }
 .toolbar-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; }
